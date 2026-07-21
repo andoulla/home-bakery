@@ -31,15 +31,16 @@ yarn dev                                       # backend :3001, frontend :3000
 
 ## Scripts (run from repo root)
 
-| Script                         | What it does                      |
-| ------------------------------ | --------------------------------- |
-| `yarn dev`                     | run both workspaces in watch mode |
-| `yarn build`                   | production build, both workspaces |
-| `yarn lint` / `lint:fix`       | ESLint, whole repo, one config    |
-| `yarn format` / `format:check` | Prettier, whole repo              |
-| `yarn typecheck`               | `tsc --noEmit`, both workspaces   |
-| `yarn test` / `test:coverage`  | Jest, both workspaces             |
-| `yarn db:up` / `db:down`       | local Postgres via Docker         |
+| Script                         | What it does                                    |
+| ------------------------------ | ----------------------------------------------- |
+| `yarn start`                   | colima (if needed) + postgres + both workspaces |
+| `yarn dev`                     | run both workspaces in watch mode               |
+| `yarn build`                   | production build, both workspaces               |
+| `yarn lint` / `lint:fix`       | ESLint, whole repo, one config                  |
+| `yarn format` / `format:check` | Prettier, whole repo                            |
+| `yarn typecheck`               | `tsc --noEmit`, both workspaces                 |
+| `yarn test` / `test:coverage`  | Jest, both workspaces                           |
+| `yarn db:up` / `db:down`       | local Postgres via Docker                       |
 
 ## CI/CD
 

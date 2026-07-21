@@ -6,6 +6,7 @@
     "backend"
   ],
   "scripts": {
+    "start": "./scripts/start.sh",
     "dev": "concurrently -n backend,frontend -c blue,green \"yarn workspace backend start:dev\" \"yarn workspace frontend dev\"",
     "build": "yarn workspace backend build && yarn workspace frontend build",
     "lint": "eslint .",
