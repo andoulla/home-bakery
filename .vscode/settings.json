@@ -1,0 +1,10 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "[typescript][typescriptreact][json][jsonc][markdown][css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}

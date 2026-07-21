@@ -1,0 +1,36 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"yarn workspace backend start:dev\" \"yarn workspace frontend dev\"",
+    "build": "yarn workspace backend build && yarn workspace frontend build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\" --ignore-path .gitignore",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\" --ignore-path .gitignore",
+    "typecheck": "yarn workspace backend typecheck && yarn workspace frontend typecheck",
+    "test": "yarn workspace backend test && yarn workspace frontend test",
+    "test:coverage": "yarn workspace backend test:cov && yarn workspace frontend test:coverage",
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "prepare": "git config core.hooksPath .githooks"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21",
+    "@commitlint/config-conventional": "^21",
+    "@eslint/js": "^9",
+    "concurrently": "^9",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "eslint-config-prettier": "^10",
+    "eslint-plugin-import": "^2",
+    "globals": "^16",
+    "lint-staged": "^17",
+    "prettier": "^3",
+    "typescript-eslint": "^8"
+  }
+}
